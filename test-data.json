@@ -1,0 +1,254 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "name": "Convert a short daily greeting phrase",
+    "input": "oyaage sathi anthaya kohomadha?",
+    "expected": "ඔයාගෙ සති අන්තය කොහොමද?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "name": "Long mixed-language input with slang",
+    "input": "machan mata  office ekee  meeting ekee Zoom link eka email ekak vidhihata evanna puLuvandha? Please send it before 11am.",
+    "expected": "මචන් මට  office එකේ  meeting එකේ Zoom link එක email එකක් විදිහට එවන්න පුළුවන්ද? Please send it before 11am.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "name": "Convert a short request phrase",
+    "input": "oyaata puLuvandha mata ee help eka karanna?",
+    "expected": "ඔයාට පුළුවන්ද මට ඒ help එක කරන්න?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "name": "Convert a compound sentence",
+    "input": "mama kadee yanavaa, kanna monavahari aran ennam.",
+    "expected": "මම කඩේ යනවා, කන්න මොනවහරි අරන් එන්නම්.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "name": "Convert a complex sentence",
+    "input": "oyaa heta ena nisaa mamath enavaa.",
+    "expected": "ඔයා හෙට එන නිසා මමත් එනවා.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "name": "Convert interrogative sentence",
+    "input": "oyaa hoDHin needha?",
+    "expected": "ඔයා හොඳින් නේද?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "name": "Short daily statement",
+    "input": "mama dhaen kiribath kanavaa.",
+    "expected": "මම දැන් කිරිබත් කනවා.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "name": "Convert negative sentence",
+    "input": "mata eeka ehema epaa.",
+    "expected": "මට ඒක එහෙම එපා.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "name": "Convert Greeting + question",
+    "input": "aayuboovan! oyaata kohomadha?",
+    "expected": "ආයුබෝවන්! ඔයාට කොහොමද?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "name": "Convert Imperative sentence",
+    "input": "vahaama athanata yanna!",
+    "expected": "වහාම අතනට යන්න!",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "name": "Tense variation past",
+    "input": "mama giya sathiye pansal giyaa",
+    "expected": "මම ගිය සතියෙ පන්සල් ගියා",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "name": "Tense variation future",
+    "input": "api anidhdhaa kandy yamu.",
+    "expected": "අපි අනිද්දා kandy යමු.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "name": "Pronoun variation",
+    "input": "api hariyata vaeda karamu.",
+    "expected": "අපි හරියට වැඩ කරමු.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "name": "Plural usage",
+    "input": "Lamayi school yannee school bus eken.",
+    "expected": "ළමයි school යන්නේ school bus එකෙන්.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "name": "Repeated word emphasis",
+    "input": "hari hari, eeka hari.",
+    "expected": "හරි හරි, ඒක හරි.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "name": "Punctuation handling",
+    "input": "anee! oyaa dhaen enavadha?",
+    "expected": "අනේ! ඔයා දැන් එනවද?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "name": "Convert imperative sentence",
+    "input": "puLuvannam oyaa mata link eka WhatsApp karanna.",
+    "expected": "පුළුවන්නම් ඔයා මට link එක WhatsApp කරන්න.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "name": "Multi-word collocation",
+    "input": "mata oona poddak inna neveyi, passe gihin enna.",
+    "expected": "මට ඕන පොඩ්ඩක් ඉන්න නෙවෙයි, පස්සෙ ගිහින් එන්න.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "name": "Currency + number convert",
+    "input": "adha bill eka Rs. 5343 dha?",
+    "expected": "අද bill එක Rs. 5343 ද?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "name": "Time format",
+    "input": "adha meeting eka 10.30 AM dha patan gannee?",
+    "expected": "අද meeting එක 10.30 AM ද පටන් ගන්නේ?",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "name": "Date format",
+    "input": "25/02/2026 api gedhara inne.",
+    "expected": "25/02/2026 අපි ගෙදර ඉන්නේ.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "name": "Convert Units of measurement",
+    "input": "mata fresh milk 250ml oone.",
+    "expected": "මට fresh milk 250ml ඕනෙ.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0023",
+    "name": "Convert Multiple spaces ",
+    "input": "mama gedhara yanavaa.",
+    "expected": "මම ගෙදර යනවා.",
+    "shouldPass": true
+  },
+  {
+    "id": "Pos_Fun_0024",
+    "name": "Convert Medium paragraph",
+    "input": "adha mama campus giyaa. passe traffic nisaa late unaa. ee nisaa mama sir ta kiyalaa excuse ekak gaththa.",
+    "expected": "අද මම campus ගියා. පස්සෙ traffic නිසා late උනා. ඒ නිසා මම sir ට කියලා excuse එකක් ගත්ත.",
+    "shouldPass": true
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "name": "Joined words stress test",
+    "input": "mamage dharayanavaa",
+    "expected": "මම ගෙදර යනවා",
+    "shouldPass": true
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "name": "Misspelled word",
+    "input": "mama gedara yanavaa",
+    "expected": "මම ගෙදර යනවා.",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "name": "Mixed punctuation chaos",
+    "input": "anee?? oyaa enavadha!!",
+    "expected": "අඅනේ? ඔයා එනවද!",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "name": "Two sentences without clear separation",
+    "input": "mama campus enavaa oyaa kohomadha enne",
+    "expected": "මම campus එනවා. ඔයා කොහොමද එන්නෙ?",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "name": "Slang handling",
+    "input": "Thanks machan",
+    "expected": "තැන්ක්ස් machan",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "name": "Overly long unformatted text",
+    "input": "oba oba  oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba  oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba oba ",
+    "expected": "ඔබ ඔබ  ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ  ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ඔබ ",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "name": "Symbols inside words",
+    "input": "m$ma bat$  kanav&a",
+    "expected": "මම බත්  කනවා",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "name": "Excessive spacing causing instability",
+    "input": "api  heta   yamu",
+    "expected": "අපි හෙට යමු",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "name": "Mixed case chaos",
+    "input": "aPi heTa yaMu",
+    "expected": "අපි හෙට යමු",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_Fun_0010",
+    "name": "Invalid characters",
+    "input": "mama ??? bath kanavaa",
+    "expected": "මම බත් කනවා",
+    "shouldPass": false
+  },
+  {
+    "id": "Neg_UI_0001",
+    "name": "Text overflow with small window",
+    "input": "yami yami  yami yami yami yami yami yami yami yami  yami yami yami yami yami yami yami yami  yami yami yami yami yami yami",
+    "expected": "යමි යමි  යමි යමි යමි යමි යමි යමි යමි යමි  යමි යමි යමි යමි යමි යමි යමි යමි  යමි යමි යමි යමි යමි යමි ",
+    "shouldPass": false
+  },
+  {
+  "id": "Neg_Fun_111",
+  "input": "eyaalaasellamkaranavaa",
+  "expected": "එයාලා සෙල්ලම් කරනවා",
+  "shouldPass": false
+}
+
+]
